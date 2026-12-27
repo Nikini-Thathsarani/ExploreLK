@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="250dp"
+    android:viewportWidth="400"
+    android:viewportHeight="250">
+  <!-- Misty Morning Sky -->
+  <path android:fillColor="#ECEFF1" android:pathData="M0,0h400v140h-400z"/>
+  <!-- Rolling Misty Hills -->
+  <path android:fillColor="#7CB342" android:pathData="M0,120 Q100,70 200,110 T400,80 L400,250 L0,250 Z"/>
+  <path android:fillColor="#558B2F" android:pathData="M0,150 Q120,110 240,145 T400,120 L400,250 L0,250 Z"/>
+  <!-- Colonial Bungalow -->
+  <path android:fillColor="#D32F2F" android:pathData="M160,140 L190,110 L220,140 Z"/>
+  <path android:fillColor="#FAFAFA" android:pathData="M165,140h50v30h-50z"/>
+  <!-- Tea Plantation Field -->
+  <path android:fillColor="#33691E" android:pathData="M0,175 Q100,160 200,180 T400,170 L400,250 L0,250 Z"/>
+</vector>

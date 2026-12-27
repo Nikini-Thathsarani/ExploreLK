@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="250dp"
+    android:viewportWidth="400"
+    android:viewportHeight="250">
+  <!-- Sunset Sky -->
+  <path android:fillColor="#FFE0B2" android:pathData="M0,0h400v130h-400z"/>
+  <!-- Setting Sun -->
+  <path android:fillColor="#FF7043" android:pathData="M160,110a40,40 0 1,0 80,0a40,40 0 1,0 -80,0"/>
+  <!-- Ocean Blue -->
+  <path android:fillColor="#0288D1" android:pathData="M0,130h400v60h-400z"/>
+  <path android:fillColor="#0277BD" android:pathData="M0,160 Q100,150 200,165 T400,160 L400,250 L0,250 Z"/>
+  <!-- Golden Beach Sand -->
+  <path android:fillColor="#FFCA28" android:pathData="M0,190 Q120,175 240,195 T400,190 L400,250 L0,250 Z"/>
+  <!-- Coconut Tree Silhouette -->
+  <path android:fillColor="#3E2723" android:pathData="M50,250 Q60,180 80,120 L86,122 Q66,180 56,250 Z"/>
+  <path android:fillColor="#1B5E20" android:pathData="M80,120 Q50,100 20,110 M80,120 Q60,80 40,70 M80,120 Q90,70 120,80 M80,120 Q110,100 130,120"/>
+</vector>
