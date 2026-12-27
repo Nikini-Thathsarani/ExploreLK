@@ -3,32 +3,27 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <!-- Brand Colors - ExploreLK Sri Lanka Theme -->
-    <color name="primary">#00695C</color>
-    <color name="primary_dark">#004D40</color>
-    <color name="primary_light">#E0F2F1</color>
-    <color name="accent_gold">#F57F17</color>
-    <color name="accent_gold_light">#FFF8E1</color>
-    <color name="ocean_blue">#0277BD</color>
-    <color name="ocean_blue_light">#E1F5FE</color>
+    <!-- Requested Color Palette -->
+    <color name="primary">#123B36</color>
+    <color name="secondary">#2B7770</color>
+    <color name="background">#F4F0E7</color>
+    <color name="accent">#E5A85A</color>
+    <color name="accent_gold">#E5A85A</color>
+    <color name="ocean_blue">#2B7770</color>
+    <color name="text_color">#26332F</color>
+    <color name="text_secondary">#5C7069</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="chip_bg">#E6E0D4</color>
 
-    <!-- Surface and Text -->
-    <color name="background">#F8F9FA</color>
-    <color name="surface">#FFFFFF</color>
-    <color name="text_primary">#1F2937</color>
-    <color name="text_secondary">#6B7280</color>
-    <color name="divider">#E5E7EB</color>
-    <color name="card_stroke">#E5E7EB</color>
+    <!-- Star & Favorite -->
+    <color name="star_color">#E5A85A</color>
+    <color name="fav_color">#E53935</color>
 
-    <!-- States & Category Accent Colors -->
-    <color name="category_beach">#0288D1</color>
-    <color name="category_heritage">#D84315</color>
-    <color name="category_hill">#2E7D32</color>
-    <color name="category_wildlife">#EF6C00</color>
-    <color name="category_waterfall">#0097A7</color>
-    <color name="category_food">#C2185B</color>
-
-    <!-- Star Rating -->
-    <color name="star_active">#FFC107</color>
-    <color name="star_inactive">#D1D5DB</color>
+    <!-- Category Accents -->
+    <color name="category_beach">#2B7770</color>
+    <color name="category_mountain">#123B36</color>
+    <color name="category_waterfall">#007791</color>
+    <color name="category_historical">#9A532C</color>
+    <color name="category_wildlife">#3B6E37</color>
+    <color name="category_adventure">#D97706</color>
 </resources>
