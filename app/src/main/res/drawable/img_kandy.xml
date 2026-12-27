@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="250dp"
+    android:viewportWidth="400"
+    android:viewportHeight="250">
+  <!-- Sky -->
+  <path android:fillColor="#FFF3E0" android:pathData="M0,0h400v140h-400z"/>
+  <!-- Mountains -->
+  <path android:fillColor="#A1887F" android:pathData="M0,130 L120,70 L240,120 L360,60 L400,100 L400,250 L0,250 Z"/>
+  <!-- Temple Palace Silhouette -->
+  <path android:fillColor="#D84315" android:pathData="M140,140 L160,100 L240,100 L260,140 Z"/>
+  <path android:fillColor="#F57F17" android:pathData="M170,100 L180,80 L220,80 L230,100 Z"/>
+  <path android:fillColor="#FFF" android:pathData="M130,140h140v20h-140z"/>
+  <!-- Kandy Lake Water -->
+  <path android:fillColor="#00838F" android:pathData="M0,160h400v90h-400z"/>
+  <path android:fillColor="#006064" android:pathData="M0,185 Q100,175 200,190 T400,185 L400,250 L0,250 Z"/>
+</vector>

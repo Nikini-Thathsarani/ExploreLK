@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="250dp"
+    android:viewportWidth="400"
+    android:viewportHeight="250">
+  <!-- Sky & Misty Hills -->
+  <path android:fillColor="#E0F2F1" android:pathData="M0,0h400v140h-400z"/>
+  <!-- Background Mountains -->
+  <path android:fillColor="#80CBC4" android:pathData="M0,130 L90,60 L200,110 L310,50 L400,120 L400,250 L0,250 Z"/>
+  <path android:fillColor="#4DB6AC" android:pathData="M0,150 L140,90 L260,140 L400,100 L400,250 L0,250 Z"/>
+  <!-- Nine Arch Bridge Structure -->
+  <path android:fillColor="#8D6E63" android:pathData="M20,160h360v15h-360z"/>
+  <path android:fillColor="#5D4037" android:pathData="M40,175h30v65h-30z M90,175h30v65h-30z M140,175h30v65h-30z M190,175h30v65h-30z M240,175h30v65h-30z M290,175h30v65h-30z M340,175h30v65h-30z"/>
+  <!-- Green Valley & Tea Trees -->
+  <path android:fillColor="#004D40" android:pathData="M0,190 Q100,170 200,195 T400,190 L400,250 L0,250 Z"/>
+</vector>
