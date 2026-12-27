@@ -1,7 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.ExploreLK" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/accent_gold</item>
+        <item name="colorTertiary">@color/ocean_blue</item>
+        <item name="android:statusBarColor">@color/black</item>
     </style>
+
+    <style name="Theme.ExploreLK" parent="Base.Theme.ExploreLK" />
 </resources>

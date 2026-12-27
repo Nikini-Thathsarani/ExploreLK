@@ -1,3 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">ExploreLK</string>
+    <string name="app_tagline">Discover the Beauty of Sri Lanka</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Explore</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_favorites">Saved</string>
+    <string name="nav_tips">Travel Tips</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">Ayubowan! 🇱🇰</string>
+    <string name="home_subtitle">Where would you like to explore today?</string>
+    <string name="search_hint">Search destinations, cities, or activities…</string>
+    <string name="featured_title">Must-Visit Spots</string>
+    <string name="popular_title">Top Destinations</string>
+    <string name="all_categories">All</string>
+    <string name="view_all">View All</string>
+    <string name="no_results_title">No Destinations Found</string>
+    <string name="no_results_desc">Try searching with a different term or category.</string>
+    <string name="clear_search">Clear Search</string>
+
+    <!-- Categories Screen -->
+    <string name="categories_title">Explore by Category</string>
+    <string name="categories_subtitle">Find attractions based on your travel interests</string>
+    <string name="places_count">%1$d Destinations</string>
+
+    <!-- Favorites Screen -->
+    <string name="favorites_title">Saved Destinations</string>
+    <string name="favorites_subtitle">Your bookmarked places across Sri Lanka</string>
+    <string name="no_favorites_title">No Saved Destinations Yet</string>
+    <string name="no_favorites_desc">Tap the heart icon on any place to save it to your wishlist!</string>
+    <string name="explore_now">Discover Places</string>
+
+    <!-- Tips Screen -->
+    <string name="tips_title">Sri Lanka Travel Guide</string>
+    <string name="tips_subtitle">Essential advice for a safe and memorable journey</string>
+
+    <!-- Detail Screen -->
+    <string name="highlights_title">Highlights &amp; Attractions</string>
+    <string name="practical_info_title">Practical Information</string>
+    <string name="location_label">Location</string>
+    <string name="best_time_label">Best Time to Visit</string>
+    <string name="entry_fee_label">Entry Fee</string>
+    <string name="opening_hours_label">Opening Hours</string>
+    <string name="btn_get_directions">Get Directions</string>
+    <string name="btn_share">Share Place</string>
+    <string name="added_to_favorites">Saved to your wishlist!</string>
+    <string name="removed_from_favorites">Removed from saved places.</string>
+    <string name="share_text">Check out %1$s in Sri Lanka on ExploreLK!</string>
+
+    <!-- General -->
+    <string name="rating_format">%1$.1f (%2$d reviews)</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading destinations…</string>
 </resources>
